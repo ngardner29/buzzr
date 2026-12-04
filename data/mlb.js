@@ -822,7 +822,7 @@ const MLB_PLAYERS = [
     "posGroup": "IF",
     "height": 71,
     "heightDisplay": "5' 11\"",
-    "age": 22,
+    "age": 23,
     "jersey": 7,
     "weight": 200,
     "bats": "L",
