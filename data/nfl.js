@@ -290,24 +290,6 @@ const NFL_PLAYERS = [
     "college": "South Carolina"
   },
   {
-    "id": "4360423",
-    "name": "Michael Penix Jr.",
-    "team": "Falcons",
-    "teamFull": "Atlanta Falcons",
-    "conference": "NFC",
-    "division": "South",
-    "position": "QB",
-    "posGroup": "OFF",
-    "height": 75,
-    "heightDisplay": "6' 3\"",
-    "age": 26,
-    "jersey": 9,
-    "weight": 220,
-    "bats": "",
-    "throws": "",
-    "college": "Washington"
-  },
-  {
     "id": "4360248",
     "name": "Kyle Pitts Sr.",
     "team": "Falcons",
@@ -378,6 +360,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Virginia"
+  },
+  {
+    "id": "4360423",
+    "name": "Michael Penix Jr.",
+    "team": "Falcons",
+    "teamFull": "Atlanta Falcons",
+    "conference": "NFC",
+    "division": "South",
+    "position": "QB",
+    "posGroup": "OFF",
+    "height": 75,
+    "heightDisplay": "6' 3\"",
+    "age": 26,
+    "jersey": 9,
+    "weight": 220,
+    "bats": "",
+    "throws": "",
+    "college": "Washington"
   },
   {
     "id": "3917792",
@@ -2540,24 +2540,6 @@ const NFL_PLAYERS = [
     "college": "USC"
   },
   {
-    "id": "4035538",
-    "name": "David Montgomery",
-    "team": "Texans",
-    "teamFull": "Houston Texans",
-    "conference": "AFC",
-    "division": "South",
-    "position": "RB",
-    "posGroup": "OFF",
-    "height": 71,
-    "heightDisplay": "5' 11\"",
-    "age": 29,
-    "jersey": 32,
-    "weight": 230,
-    "bats": "",
-    "throws": "",
-    "college": "Iowa State"
-  },
-  {
     "id": "3843945",
     "name": "Foster Moreau",
     "team": "Texans",
@@ -2646,6 +2628,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Ohio State"
+  },
+  {
+    "id": "4035538",
+    "name": "David Montgomery",
+    "team": "Texans",
+    "teamFull": "Houston Texans",
+    "conference": "AFC",
+    "division": "South",
+    "position": "RB",
+    "posGroup": "OFF",
+    "height": 71,
+    "heightDisplay": "5' 11\"",
+    "age": 29,
+    "jersey": 32,
+    "weight": 230,
+    "bats": "",
+    "throws": "",
+    "college": "Iowa State"
   },
   {
     "id": "4683151",
@@ -4034,24 +4034,6 @@ const NFL_PLAYERS = [
     "college": "South Alabama"
   },
   {
-    "id": "4714379",
-    "name": "Seydou Traore",
-    "team": "Dolphins",
-    "teamFull": "Miami Dolphins",
-    "conference": "AFC",
-    "division": "East",
-    "position": "TE",
-    "posGroup": "OFF",
-    "height": 76,
-    "heightDisplay": "6' 4\"",
-    "age": 24,
-    "jersey": 83,
-    "weight": 235,
-    "bats": "",
-    "throws": "",
-    "college": "Mississippi State"
-  },
-  {
     "id": "4682745",
     "name": "Jaylen Wright",
     "team": "Dolphins",
@@ -4068,6 +4050,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Tennessee"
+  },
+  {
+    "id": "4714379",
+    "name": "Seydou Traore",
+    "team": "Dolphins",
+    "teamFull": "Miami Dolphins",
+    "conference": "AFC",
+    "division": "East",
+    "position": "TE",
+    "posGroup": "OFF",
+    "height": 76,
+    "heightDisplay": "6' 4\"",
+    "age": 24,
+    "jersey": 83,
+    "weight": 235,
+    "bats": "",
+    "throws": "",
+    "college": "Mississippi State"
   },
   {
     "id": "4569603",
