@@ -3162,7 +3162,7 @@ const NBA_PLAYERS = [
     "posGroup": "F",
     "height": 82,
     "heightDisplay": "6' 10\"",
-    "age": 19,
+    "age": 20,
     "jersey": 15,
     "weight": 211,
     "bats": "",
