@@ -254,6 +254,24 @@ const NFL_PLAYERS = [
     "college": "Stanford"
   },
   {
+    "id": "3917792",
+    "name": "Daniel Jones",
+    "team": "Falcons",
+    "teamFull": "Atlanta Falcons",
+    "conference": "NFC",
+    "division": "South",
+    "position": "QB",
+    "posGroup": "OFF",
+    "height": 77,
+    "heightDisplay": "6' 5\"",
+    "age": 29,
+    "jersey": 6,
+    "weight": 230,
+    "bats": "",
+    "throws": "",
+    "college": "Duke"
+  },
+  {
     "id": "4426502",
     "name": "Drake London",
     "team": "Falcons",
@@ -378,24 +396,6 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Washington"
-  },
-  {
-    "id": "3917792",
-    "name": "Daniel Jones",
-    "team": "Falcons",
-    "teamFull": "Atlanta Falcons",
-    "conference": "NFC",
-    "division": "South",
-    "position": "QB",
-    "posGroup": "OFF",
-    "height": 77,
-    "heightDisplay": "6' 5\"",
-    "age": 29,
-    "jersey": null,
-    "weight": 230,
-    "bats": "",
-    "throws": "",
-    "college": "Duke"
   },
   {
     "id": "4690013",
@@ -1290,7 +1290,7 @@ const NFL_PLAYERS = [
     "posGroup": "OFF",
     "height": 76,
     "heightDisplay": "6' 4\"",
-    "age": 29,
+    "age": 30,
     "jersey": 9,
     "weight": 215,
     "bats": "",
