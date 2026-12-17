@@ -6096,7 +6096,7 @@ const NFL_PLAYERS = [
     "posGroup": "OFF",
     "height": 71,
     "heightDisplay": "5' 11\"",
-    "age": 26,
+    "age": 27,
     "jersey": 36,
     "weight": 210,
     "bats": "",
