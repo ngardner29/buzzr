@@ -128,24 +128,6 @@ const NFL_PLAYERS = [
     "college": "Colorado State"
   },
   {
-    "id": "4374045",
-    "name": "Teagan Quitoriano",
-    "team": "Cardinals",
-    "teamFull": "Arizona Cardinals",
-    "conference": "NFC",
-    "division": "West",
-    "position": "TE",
-    "posGroup": "OFF",
-    "height": 78,
-    "heightDisplay": "6' 6\"",
-    "age": 26,
-    "jersey": 47,
-    "weight": 259,
-    "bats": "",
-    "throws": "",
-    "college": "Oregon State"
-  },
-  {
     "id": "4869132",
     "name": "Reggie Virgil",
     "team": "Cardinals",
@@ -180,6 +162,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Eastern Washington"
+  },
+  {
+    "id": "4374045",
+    "name": "Teagan Quitoriano",
+    "team": "Cardinals",
+    "teamFull": "Arizona Cardinals",
+    "conference": "NFC",
+    "division": "West",
+    "position": "TE",
+    "posGroup": "OFF",
+    "height": 78,
+    "heightDisplay": "6' 6\"",
+    "age": 26,
+    "jersey": 47,
+    "weight": 259,
+    "bats": "",
+    "throws": "",
+    "college": "Oregon State"
   },
   {
     "id": "4360761",
