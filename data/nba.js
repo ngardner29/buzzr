@@ -1478,24 +1478,6 @@ const NBA_PLAYERS = [
     "college": ""
   },
   {
-    "id": "4432107",
-    "name": "Marcus Sasser",
-    "team": "Mavericks",
-    "teamFull": "Dallas Mavericks",
-    "conference": "Western",
-    "division": "Southwest",
-    "position": "G",
-    "posGroup": "G",
-    "height": 73,
-    "heightDisplay": "6' 1\"",
-    "age": 26,
-    "jersey": 8,
-    "weight": 195,
-    "bats": "",
-    "throws": "",
-    "college": "Houston"
-  },
-  {
     "id": "4278078",
     "name": "P.J. Washington",
     "team": "Mavericks",
@@ -1710,24 +1692,6 @@ const NBA_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Kentucky"
-  },
-  {
-    "id": "4433629",
-    "name": "Ryan Nembhard",
-    "team": "Nuggets",
-    "teamFull": "Denver Nuggets",
-    "conference": "Western",
-    "division": "Northwest",
-    "position": "G",
-    "posGroup": "G",
-    "height": 71,
-    "heightDisplay": "5' 11\"",
-    "age": 23,
-    "jersey": 9,
-    "weight": 180,
-    "bats": "",
-    "throws": "",
-    "college": "Gonzaga"
   },
   {
     "id": "4432181",
@@ -2100,7 +2064,7 @@ const NBA_PLAYERS = [
     "posGroup": "G",
     "height": 75,
     "heightDisplay": "6' 3\"",
-    "age": 23,
+    "age": 24,
     "jersey": 3,
     "weight": 206,
     "bats": "",
@@ -4268,6 +4232,24 @@ const NBA_PLAYERS = [
     "college": "Iowa"
   },
   {
+    "id": "5159925",
+    "name": "Nikola Topic",
+    "team": "Thunder",
+    "teamFull": "Oklahoma City Thunder",
+    "conference": "Western",
+    "division": "Northwest",
+    "position": "G",
+    "posGroup": "G",
+    "height": 78,
+    "heightDisplay": "6' 6\"",
+    "age": 21,
+    "jersey": 44,
+    "weight": 200,
+    "bats": "",
+    "throws": "",
+    "college": ""
+  },
+  {
     "id": "4432823",
     "name": "Jaylin Williams",
     "team": "Thunder",
@@ -4358,24 +4340,6 @@ const NBA_PLAYERS = [
     "college": "Arkansas"
   },
   {
-    "id": "4278572",
-    "name": "Jamal Cain",
-    "team": "Magic",
-    "teamFull": "Orlando Magic",
-    "conference": "Eastern",
-    "division": "Southeast",
-    "position": "F",
-    "posGroup": "F",
-    "height": 79,
-    "heightDisplay": "6' 7\"",
-    "age": 27,
-    "jersey": 8,
-    "weight": 191,
-    "bats": "",
-    "throws": "",
-    "college": "Oakland"
-  },
-  {
     "id": "3133635",
     "name": "Jevon Carter",
     "team": "Magic",
@@ -4428,6 +4392,24 @@ const NBA_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Colorado"
+  },
+  {
+    "id": "4397140",
+    "name": "Kevin Porter Jr.",
+    "team": "Magic",
+    "teamFull": "Orlando Magic",
+    "conference": "Eastern",
+    "division": "Southeast",
+    "position": "G",
+    "posGroup": "G",
+    "height": 77,
+    "heightDisplay": "6' 5\"",
+    "age": 26,
+    "jersey": 7,
+    "weight": 203,
+    "bats": "",
+    "throws": "",
+    "college": "USC"
   },
   {
     "id": "5239561",
@@ -5832,6 +5814,24 @@ const NBA_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Ohio State"
+  },
+  {
+    "id": "4432174",
+    "name": "Cam Thomas",
+    "team": "Jazz",
+    "teamFull": "Utah Jazz",
+    "conference": "Western",
+    "division": "Northwest",
+    "position": "G",
+    "posGroup": "G",
+    "height": 75,
+    "heightDisplay": "6' 3\"",
+    "age": 25,
+    "jersey": 24,
+    "weight": 210,
+    "bats": "",
+    "throws": "",
+    "college": "LSU"
   },
   {
     "id": "4278129",

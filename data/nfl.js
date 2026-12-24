@@ -1092,7 +1092,7 @@ const NFL_PLAYERS = [
     "posGroup": "OFF",
     "height": 78,
     "heightDisplay": "6' 6\"",
-    "age": 28,
+    "age": 29,
     "jersey": 81,
     "weight": 228,
     "bats": "",
@@ -1748,24 +1748,6 @@ const NFL_PLAYERS = [
     "college": "Clemson"
   },
   {
-    "id": "4242355",
-    "name": "Jake Ferguson",
-    "team": "Cowboys",
-    "teamFull": "Dallas Cowboys",
-    "conference": "NFC",
-    "division": "East",
-    "position": "TE",
-    "posGroup": "OFF",
-    "height": 77,
-    "heightDisplay": "6' 5\"",
-    "age": 27,
-    "jersey": 87,
-    "weight": 250,
-    "bats": "",
-    "throws": "",
-    "college": "Wisconsin"
-  },
-  {
     "id": "5083754",
     "name": "Ryan Flournoy",
     "team": "Cowboys",
@@ -1926,6 +1908,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "North Carolina"
+  },
+  {
+    "id": "4242355",
+    "name": "Jake Ferguson",
+    "team": "Cowboys",
+    "teamFull": "Dallas Cowboys",
+    "conference": "NFC",
+    "division": "East",
+    "position": "TE",
+    "posGroup": "OFF",
+    "height": 77,
+    "heightDisplay": "6' 5\"",
+    "age": 27,
+    "jersey": 87,
+    "weight": 250,
+    "bats": "",
+    "throws": "",
+    "college": "Wisconsin"
   },
   {
     "id": "4383440",
@@ -5510,24 +5510,6 @@ const NFL_PLAYERS = [
     "college": "Virginia"
   },
   {
-    "id": "3929630",
-    "name": "Saquon Barkley",
-    "team": "Eagles",
-    "teamFull": "Philadelphia Eagles",
-    "conference": "NFC",
-    "division": "East",
-    "position": "RB",
-    "posGroup": "OFF",
-    "height": 72,
-    "heightDisplay": "6' 0\"",
-    "age": 29,
-    "jersey": 26,
-    "weight": 233,
-    "bats": "",
-    "throws": "",
-    "college": "Penn State"
-  },
-  {
     "id": "4715355",
     "name": "Darius Cooper",
     "team": "Eagles",
@@ -5706,6 +5688,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Vanderbilt"
+  },
+  {
+    "id": "3929630",
+    "name": "Saquon Barkley",
+    "team": "Eagles",
+    "teamFull": "Philadelphia Eagles",
+    "conference": "NFC",
+    "division": "East",
+    "position": "RB",
+    "posGroup": "OFF",
+    "height": 72,
+    "heightDisplay": "6' 0\"",
+    "age": 29,
+    "jersey": 26,
+    "weight": 233,
+    "bats": "",
+    "throws": "",
+    "college": "Penn State"
   },
   {
     "id": "4685261",
@@ -6464,24 +6464,6 @@ const NFL_PLAYERS = [
     "college": "Oregon"
   },
   {
-    "id": "5097554",
-    "name": "Kameron Johnson",
-    "team": "Buccaneers",
-    "teamFull": "Tampa Bay Buccaneers",
-    "conference": "NFC",
-    "division": "South",
-    "position": "WR",
-    "posGroup": "OFF",
-    "height": 70,
-    "heightDisplay": "5' 10\"",
-    "age": 24,
-    "jersey": 19,
-    "weight": 170,
-    "bats": "",
-    "throws": "",
-    "college": "Barton"
-  },
-  {
     "id": "4608810",
     "name": "Tez Johnson",
     "team": "Buccaneers",
@@ -6606,6 +6588,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Memphis"
+  },
+  {
+    "id": "5097554",
+    "name": "Kameron Johnson",
+    "team": "Buccaneers",
+    "teamFull": "Tampa Bay Buccaneers",
+    "conference": "NFC",
+    "division": "South",
+    "position": "WR",
+    "posGroup": "OFF",
+    "height": 70,
+    "heightDisplay": "5' 10\"",
+    "age": 24,
+    "jersey": 19,
+    "weight": 170,
+    "bats": "",
+    "throws": "",
+    "college": "Barton"
   },
   {
     "id": "4883647",
