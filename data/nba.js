@@ -1604,6 +1604,24 @@ const NBA_PLAYERS = [
     "college": "Gonzaga"
   },
   {
+    "id": "4565698",
+    "name": "Bryce Hopkins",
+    "team": "Nuggets",
+    "teamFull": "Denver Nuggets",
+    "conference": "Western",
+    "division": "Northwest",
+    "position": "F",
+    "posGroup": "F",
+    "height": 79,
+    "heightDisplay": "6' 7\"",
+    "age": 24,
+    "jersey": 13,
+    "weight": 220,
+    "bats": "",
+    "throws": "",
+    "college": "St. John's"
+  },
+  {
     "id": "3138196",
     "name": "Cameron Johnson",
     "team": "Nuggets",
@@ -3420,24 +3438,6 @@ const NBA_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Toledo"
-  },
-  {
-    "id": "4277843",
-    "name": "Gary Trent Jr.",
-    "team": "Bucks",
-    "teamFull": "Milwaukee Bucks",
-    "conference": "Eastern",
-    "division": "Central",
-    "position": "G",
-    "posGroup": "G",
-    "height": 77,
-    "heightDisplay": "6' 5\"",
-    "age": 27,
-    "jersey": 5,
-    "weight": 204,
-    "bats": "",
-    "throws": "",
-    "college": "Duke"
   },
   {
     "id": "3133628",
