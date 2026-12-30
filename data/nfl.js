@@ -4466,24 +4466,6 @@ const NFL_PLAYERS = [
     "college": "South Alabama"
   },
   {
-    "id": "4242512",
-    "name": "Malik Willis",
-    "team": "Dolphins",
-    "teamFull": "Miami Dolphins",
-    "conference": "AFC",
-    "division": "East",
-    "position": "QB",
-    "posGroup": "OFF",
-    "height": 73,
-    "heightDisplay": "6' 1\"",
-    "age": 27,
-    "jersey": 2,
-    "weight": 225,
-    "bats": "",
-    "throws": "",
-    "college": "Liberty"
-  },
-  {
     "id": "4682745",
     "name": "Jaylen Wright",
     "team": "Dolphins",
@@ -4536,6 +4518,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Virginia"
+  },
+  {
+    "id": "4242512",
+    "name": "Malik Willis",
+    "team": "Dolphins",
+    "teamFull": "Miami Dolphins",
+    "conference": "AFC",
+    "division": "East",
+    "position": "QB",
+    "posGroup": "OFF",
+    "height": 73,
+    "heightDisplay": "6' 1\"",
+    "age": 27,
+    "jersey": 2,
+    "weight": 225,
+    "bats": "",
+    "throws": "",
+    "college": "Liberty"
   },
   {
     "id": "4429205",
@@ -6932,24 +6932,6 @@ const NFL_PLAYERS = [
     "college": "Texas"
   },
   {
-    "id": "4360978",
-    "name": "David Martin-Robinson",
-    "team": "Titans",
-    "teamFull": "Tennessee Titans",
-    "conference": "AFC",
-    "division": "South",
-    "position": "TE",
-    "posGroup": "OFF",
-    "height": 75,
-    "heightDisplay": "6' 3\"",
-    "age": 27,
-    "jersey": 88,
-    "weight": 247,
-    "bats": "",
-    "throws": "",
-    "college": "Temple"
-  },
-  {
     "id": "3916148",
     "name": "Tony Pollard",
     "team": "Titans",
@@ -7056,6 +7038,24 @@ const NFL_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Miami"
+  },
+  {
+    "id": "4360978",
+    "name": "David Martin-Robinson",
+    "team": "Titans",
+    "teamFull": "Tennessee Titans",
+    "conference": "AFC",
+    "division": "South",
+    "position": "TE",
+    "posGroup": "OFF",
+    "height": 75,
+    "heightDisplay": "6' 3\"",
+    "age": 27,
+    "jersey": 88,
+    "weight": 247,
+    "bats": "",
+    "throws": "",
+    "college": "Temple"
   },
   {
     "id": "4569587",
