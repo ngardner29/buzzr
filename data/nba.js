@@ -812,24 +812,6 @@ const NBA_PLAYERS = [
     "college": ""
   },
   {
-    "id": "5281370",
-    "name": "Hannes Steinbach",
-    "team": "Hornets",
-    "teamFull": "Charlotte Hornets",
-    "conference": "Eastern",
-    "division": "Southeast",
-    "position": "F",
-    "posGroup": "F",
-    "height": 82,
-    "heightDisplay": "6' 10\"",
-    "age": 20,
-    "jersey": 22,
-    "weight": 248,
-    "bats": "",
-    "throws": "",
-    "college": "Washington"
-  },
-  {
     "id": "4395651",
     "name": "Coby White",
     "team": "Hornets",
@@ -3168,6 +3150,24 @@ const NBA_PLAYERS = [
     "bats": "",
     "throws": "",
     "college": "Louisville"
+  },
+  {
+    "id": "4431772",
+    "name": "Myron Gardner",
+    "team": "Heat",
+    "teamFull": "Miami Heat",
+    "conference": "Eastern",
+    "division": "Southeast",
+    "position": "F",
+    "posGroup": "F",
+    "height": 77,
+    "heightDisplay": "6' 5\"",
+    "age": 25,
+    "jersey": 15,
+    "weight": 225,
+    "bats": "",
+    "throws": "",
+    "college": "Little Rock"
   },
   {
     "id": "2528210",
@@ -6061,7 +6061,7 @@ const NBA_PLAYERS = [
     "height": 78,
     "heightDisplay": "6' 6\"",
     "age": 36,
-    "jersey": 23,
+    "jersey": null,
     "weight": 230,
     "bats": "",
     "throws": "",
